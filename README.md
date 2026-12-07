@@ -30,6 +30,12 @@ npx skills@latest add mesqueeb/skills/mop-the-slop
 npx skills@latest add mesqueeb/skills/read-terminal
 ```
 
+- **swift-prototype-visual-choice-gallery** — Compare SwiftUI proposals using native rendered screenshots in an HTML gallery with selectable alternatives and feedback export.
+
+```sh
+npx skills@latest add mesqueeb/skills/swift-prototype-visual-choice-gallery
+```
+
 ## Documentation
 
 - **apple-documentation** — Research Apple APIs, HIG, Swift, WWDC sessions, sample code, and Swift-DocC through the Cupertino and Sosumi CLIs.
